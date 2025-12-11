@@ -1,0 +1,5 @@
+{
+  "name": "Holiday Image Editor",
+  "description": "An AI-powered image editor that identifies key objects in photos, adds festive elements like Christmas hats (respecting head location and orientation), and removes watermarks using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
