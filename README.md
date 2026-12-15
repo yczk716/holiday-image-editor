@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Holiday Image Editor
 
-# Run and deploy your AI Studio app
+[English](#overview) | [中文说明](#中文说明)
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/drive/1qhEZ4fSz56F5mGYBPefShy-Qv2IWzNTi
+**Holiday Image Editor** is a modern **React 19 + TypeScript + Vite** web application powered by the **Google Gemini API (`@google/genai`)** for interactive holiday photo editing with before/after visual comparison (`ImageComparator`).
 
-## Run Locally
+### Tech Stack
+- React 19 + TypeScript 5.8 + Vite 6
+- `@google/genai` SDK (reads API key strictly from environment variable `GEMINI_API_KEY`)
 
-**Prerequisites:**  Node.js
+### Quick Start
 
+```bash
+npm install
+cp .env.example .env.local
+# Set GEMINI_API_KEY in .env.local
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### 中文说明
+
+基于 React 19 + TypeScript + Vite 与 Google Gemini API 构建的节日图像编辑前端应用，支持前后对比视图（`ImageComparator`），所有 API 密钥均通过本地环境变量 `GEMINI_API_KEY` 注入。
+
+## License
+
+MIT License — see [LICENSE](./LICENSE).
